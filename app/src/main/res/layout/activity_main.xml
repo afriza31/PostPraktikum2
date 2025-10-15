@@ -1,0 +1,349 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <RelativeLayout
+        android:id="@+id/navbar"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:background="#6200EE"
+        android:elevation="4dp">
+
+
+        <!-- Judul aplikasi -->
+        <TextView
+            android:id="@+id/tvTitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/stories_app"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:layout_alignParentStart="true"
+            android:layout_marginStart="16dp"
+            android:textColor="@android:color/white"
+            android:layout_centerInParent="true"
+            tools:ignore="RelativeOverlap" />
+
+        <!-- Ikon kanan -->
+        <ImageView
+            android:id="@+id/ivNotif"
+            android:layout_width="24dp"
+            android:layout_height="24dp"
+            android:contentDescription="@string/logo_pencarian"
+            android:src="@drawable/ic_image2"
+            android:layout_alignParentEnd="true"
+            android:layout_centerVertical="true"
+            android:layout_marginEnd="16dp" />
+
+    </RelativeLayout>
+
+<ScrollView
+    android:id="@+id/scrollRoot"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true">
+
+    <!-- Isi scroll -->
+    <RelativeLayout
+        android:id="@+id/contentContainer"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="12dp"
+        android:layout_marginTop="50dp">
+
+        <!-- ========= CARD 1 ========= -->
+        <RelativeLayout
+            android:id="@+id/card1"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:padding="12dp"
+            android:layout_marginBottom="12dp"
+            android:background="@android:color/white"
+            android:elevation="2dp">
+
+            <!-- Gambar ATAS -->
+            <ImageView
+                android:id="@+id/img1"
+                android:layout_width="match_parent"
+                android:layout_height="180dp"
+                android:scaleType="centerCrop"
+                android:src="@mipmap/ic_launcher"
+                android:contentDescription="@string/untitled" />
+
+            <!-- Judul di bawah gambar -->
+            <TextView
+                android:id="@+id/title1"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_below="@id/img1"
+                android:layout_marginTop="8dp"
+                android:text="@string/title1"
+                android:textStyle="bold"
+                android:textSize="16sp" />
+
+            <!-- Ringkasan -->
+            <TextView
+                android:id="@+id/summary1"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_below="@id/title1"
+                android:layout_marginTop="4dp"
+                android:text="@string/summary1"
+                android:maxLines="3"
+                android:ellipsize="end"
+                android:textSize="13sp" />
+
+            <!-- Author -->
+            <TextView
+                android:id="@+id/author1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_below="@id/summary1"
+                android:layout_marginTop="6dp"
+                android:text="@string/author1"
+                android:textSize="12sp"
+                android:textStyle="italic" />
+
+            <!-- Baris tombol kecil (Suka & Bagikan) -->
+            <LinearLayout
+                android:id="@+id/btnRow1"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_below="@id/author1"
+                android:layout_marginTop="8dp"
+                android:orientation="horizontal"
+                android:weightSum="2">
+
+                <Button
+                    android:id="@+id/btnLike1"
+                    android:layout_width="0dp"
+                    android:layout_height="40dp"
+                    android:layout_weight="1"
+                    android:text="@string/btn_like"
+                    android:backgroundTint="#ff6750a4"
+                    android:textColor="@android:color/white"
+                    android:textAllCaps="false"
+                    android:fontFamily="sans-serif-medium"
+                    android:elevation="2dp" />
+
+                <View
+                    android:layout_width="8dp"
+                    android:layout_height="match_parent" />
+
+                <Button
+                    android:id="@+id/btnShare1"
+                    android:layout_width="0dp"
+                    android:layout_height="40dp"
+                    android:layout_weight="1"
+                    android:text="@string/btn_share"
+                    android:backgroundTint="#ff6750a4"
+                    android:textColor="@android:color/white"
+                    android:textAllCaps="false"
+                    android:fontFamily="sans-serif-medium"
+                    android:elevation="2dp" />
+            </LinearLayout>
+        </RelativeLayout>
+
+        <!-- ========= CARD 2 ========= -->
+        <RelativeLayout
+            android:id="@+id/card2"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/card1"
+            android:padding="12dp"
+            android:layout_marginBottom="12dp"
+            android:background="@android:color/white"
+            android:elevation="2dp">
+
+            <ImageView
+                android:id="@+id/img2"
+                android:layout_width="match_parent"
+                android:layout_height="180dp"
+                android:scaleType="centerCrop"
+                android:src="@mipmap/ic_launcher"
+                android:contentDescription="@string/untitled" />
+
+            <TextView
+                android:id="@+id/title2"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_below="@id/img2"
+                android:layout_marginTop="8dp"
+                android:text="@string/title2"
+                android:textStyle="bold"
+                android:textSize="16sp" />
+
+            <TextView
+                android:id="@+id/summary2"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_below="@id/title2"
+                android:layout_marginTop="4dp"
+                android:text="@string/summary2"
+                android:maxLines="3"
+                android:ellipsize="end"
+                android:textSize="13sp" />
+
+            <TextView
+                android:id="@+id/author2"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_below="@id/summary2"
+                android:layout_marginTop="6dp"
+                android:text="@string/author2"
+                android:textSize="12sp"
+                android:textStyle="italic" />
+
+            <!-- Baris tombol kecil (Suka & Bagikan) untuk Card 2 -->
+            <LinearLayout
+                android:id="@+id/btnRow2"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_below="@id/author2"
+                android:layout_marginTop="8dp"
+                android:orientation="horizontal"
+                android:weightSum="2">
+
+                <Button
+                    android:id="@+id/btnLike2"
+                    android:layout_width="0dp"
+                    android:layout_height="40dp"
+                    android:layout_weight="1"
+                    android:text="@string/btn_like"
+                    android:backgroundTint="#FF6750A4"
+                    android:textColor="@android:color/white"
+                    android:textAllCaps="false"
+                    android:fontFamily="sans-serif-medium"
+                    android:elevation="2dp" />
+
+                <View
+                    android:layout_width="8dp"
+                    android:layout_height="match_parent" />
+
+                <Button
+                    android:id="@+id/btnShare2"
+                    android:layout_width="0dp"
+                    android:layout_height="40dp"
+                    android:layout_weight="1"
+                    android:text="@string/btn_share"
+                    android:backgroundTint="#FF6750A4"
+                    android:textColor="@android:color/white"
+                    android:textAllCaps="false"
+                    android:fontFamily="sans-serif-medium"
+                    android:elevation="2dp" />
+            </LinearLayout>
+
+        </RelativeLayout>
+
+        <!-- ========= CARD 3 ========= -->
+        <RelativeLayout
+            android:id="@+id/card3"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/card2"
+            android:padding="12dp"
+            android:layout_marginBottom="100dp"
+            android:background="@android:color/white"
+            android:elevation="2dp">
+
+            <ImageView
+                android:id="@+id/img3"
+                android:layout_width="match_parent"
+                android:layout_height="180dp"
+                android:scaleType="centerCrop"
+                android:src="@mipmap/ic_launcher"
+                android:contentDescription="@string/untitled" />
+
+            <TextView
+                android:id="@+id/title3"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_below="@id/img3"
+                android:layout_marginTop="8dp"
+                android:text="@string/title3"
+                android:textStyle="bold"
+                android:textSize="16sp" />
+
+            <TextView
+                android:id="@+id/summary3"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_below="@id/title3"
+                android:layout_marginTop="4dp"
+                android:text="@string/summary3"
+                android:maxLines="3"
+                android:ellipsize="end"
+                android:textSize="13sp" />
+
+            <TextView
+                android:id="@+id/author3"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_below="@id/summary3"
+                android:layout_marginTop="6dp"
+                android:text="@string/author3"
+                android:textSize="12sp"
+                android:textStyle="italic" />
+
+            <!-- Baris tombol kecil (Suka & Bagikan) untuk Card 3 -->
+            <LinearLayout
+                android:id="@+id/btnRow3"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_below="@id/author3"
+                android:layout_marginTop="8dp"
+                android:orientation="horizontal"
+                android:weightSum="2">
+
+                <Button
+                    android:id="@+id/btnLike3"
+                    android:layout_width="0dp"
+                    android:layout_height="40dp"
+                    android:layout_weight="1"
+                    android:text="@string/btn_like"
+                    android:backgroundTint="#FF6750A4"
+                    android:textColor="@android:color/white"
+                    android:textAllCaps="false"
+                    android:fontFamily="sans-serif-medium"
+                    android:elevation="2dp" />
+
+                <View
+                    android:layout_width="8dp"
+                    android:layout_height="match_parent" />
+
+                <Button
+                    android:id="@+id/btnShare3"
+                    android:layout_width="0dp"
+                    android:layout_height="40dp"
+                    android:layout_weight="1"
+                    android:text="@string/btn_share"
+                    android:backgroundTint="#FF6750A4"
+                    android:textColor="@android:color/white"
+                    android:textAllCaps="false"
+                    android:fontFamily="sans-serif-medium"
+                    android:elevation="2dp" />
+            </LinearLayout>
+
+        </RelativeLayout>
+
+
+
+    </RelativeLayout>
+</ScrollView>
+
+    <!-- TOMBOL AKSI MENGAMBANG (1 buah) -->
+    <Button
+        android:id="@+id/btnPrimaryGlobal"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:text="@string/btn_primary"
+        android:layout_alignParentBottom="true"
+        android:layout_alignParentStart="true"
+        android:layout_alignParentEnd="true"
+        android:layout_margin="12dp"
+        android:elevation="4dp" />
+
+</RelativeLayout>

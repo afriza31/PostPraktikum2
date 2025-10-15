@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Nama aplikasi -->
+    <string name="app_name">Stories App</string>
+
+    <!-- Konten Card 1 -->
+    <string name="title1">    Keindahan Tersembunyi Gunung Bromo</string>
+    <string name="summary1">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed efficitur, neque et consequat vulputate, felis velit vestibulum sapien.</string>
+    <string name="author1">Afriza</string>
+
+    <!-- Konten Card 2 -->
+    <string name="title2">Resep Nasi Goreng Spesial Keluarga</string>
+    <string name="summary2">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed efficitur, neque et consequat vulputate, felis velit vestibulum sapien.</string>
+    <string name="author2">Naufal</string>
+
+    <!-- Konten Card 3 -->
+    <string name="title3">Smartphone Terbaru Rilis dengan Kamera 200MP</string>
+    <string name="summary3">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed efficitur, neque et consequat vulputate, felis velit vestibulum sapien</string>
+    <string name="author3">Naufal Afriza</string>
+
+    <!-- Tombol-tombol umum -->
+    <string name="btn_like">Suka</string>
+    <string name="btn_share">Bagikan</string>
+    <string name="btn_primary">Tombol Aksi di Bawah</string>
+
+    <!-- Atribut umum -->
+    <string name="untitled">Gambar Android</string>
+    <string name="stories_app">Stories App</string>
+    <string name="logo_pencarian">Logo Pencarian</string>
+
+</resources>
